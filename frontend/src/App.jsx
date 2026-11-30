@@ -151,7 +151,7 @@ function App() {
                                         {filteredPosts.map((post) => (
                                             <article className="post-card" key={post.id}>
                                                 <a
-                                                    href={`/blog/${post.slug}`}
+                                                    href={`/frontend_cms/blog/${post.slug}`}
                                                     className="post-image-link"
                                                 >
                                                     {post.featured_image ? (
@@ -179,7 +179,7 @@ function App() {
                                                     </div>
 
                                                     <h3>
-                                                        <a href={`/blog/${post.slug}`}>
+                                                        <a href={`/frontend_cms/blog/${post.slug}`}>
                                                             {post.title}
                                                         </a>
                                                     </h3>
@@ -189,7 +189,7 @@ function App() {
                                                     </p>
 
                                                     <a
-                                                        href={`/blog/${post.slug}`}
+                                                        href={`/frontend_cms/blog/${post.slug}`}
                                                         className="read-more"
                                                     >
                                                         Read article <span>→</span>
@@ -257,7 +257,7 @@ function App() {
                         <div className="sidebar-cta">
                             <span className="eyebrow">STAY INFORMED</span>
                             <h3>Ideas worth sharing.</h3>
-                            <p>Explore perspectives, updates and insights from RUII.</p>
+                            <p>Explore perspectives, updates and insights from RUI.</p>
                             <a href="/contact.html">
                                 Talk to our team <span>↗</span>
                             </a>
@@ -270,7 +270,7 @@ function App() {
             <footer className="site-footer">
                 <div className="footer-inner">
                     <div className="footer-brand">
-                        <img src="https://ruiinternet.co.ke/images/logo1.PNG" alt="RUII Logo" className="header-logo logo-bottom"  />
+                        <img src="https://RUInternet.co.ke/images/logo1.PNG" alt="RUI Logo" className="header-logo logo-bottom"  />
                         <p>Ideas, technology and solutions for a connected future.</p>
                     </div>
 
@@ -290,7 +290,7 @@ function App() {
                 </div>
 
                 <div className="footer-bottom">
-                    <p>© {new Date().getFullYear()} RUII. All rights reserved.</p>
+                    <p>© {new Date().getFullYear()} RUI. All rights reserved.</p>
                     <p>Built for ideas that make a difference.</p>
                 </div>
             </footer>

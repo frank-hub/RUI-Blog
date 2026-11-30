@@ -4,7 +4,7 @@ from django.contrib.auth.models import User
 class Category(models.Model):
     name = models.CharField(max_length=100 ,unique=True)
     description = models.SlugField( unique=True)
-    slug = models.TextField(unique=True)
+    slug = models.SlugField(max_length=200 , unique=True)
 
     created_at = models.DateField(auto_now_add=True)
 
@@ -25,7 +25,7 @@ class Post(models.Model):
     ]
 
     title = models.CharField(max_length=255 ,unique=True)
-    slug = models.SlugField(unique=True)
+    slug = models.SlugField(max_length=200 , unique=True)
     excerpt =models.TextField(max_length=500, blank=True)
     content = models.TextField()
 

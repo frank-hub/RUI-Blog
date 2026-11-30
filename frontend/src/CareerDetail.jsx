@@ -51,12 +51,12 @@ function CareerDetail() {
                 <div className="header-inner">
                     <a href="/" className="brand">
                         {/* logo */}
-                        <img src="https://ruiinternet.co.ke/images/logo1.PNG" alt="RUII Logo" className="header-logo logo-top"  />
+                        <img src="https://ruiinternet.co.ke/images/logo1.PNG" alt="RUI Logo" className="header-logo logo-top"  />
                     </a>
 
                     <nav className="main-nav">
                         <a href="https://ruiinternet.co.ke">Home</a>
-                        <a href="https://ruiinternet.co.ke/about.html">About RUII</a>
+                        <a href="https://ruiinternet.co.ke/about.html">About RUI</a>
                         <a href="https://ruiinternet.co.ke/services.html">Our Services</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/blog">Blog</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/career" className="active">Careers</a>
@@ -73,7 +73,7 @@ function CareerDetail() {
             <section className="page-banner">
                 <div className="banner-overlay"></div>
                 <div className="banner-content">
-                    <span className="eyebrow">RUII CAREERS</span>
+                    <span className="eyebrow">RUI CAREERS</span>
                     <h1>Job Details</h1>
                     <p>Discover the details of this exciting opportunity.</p>
                     <div className="breadcrumbs">

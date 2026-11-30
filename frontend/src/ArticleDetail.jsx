@@ -77,7 +77,7 @@ function ArticleDetail() {
             <section className="page-banner">
                 <div className="banner-overlay"></div>
                 <div className="banner-content">
-                    <span className="eyebrow">RUII JOURNAL</span>
+                    <span className="eyebrow">RUI JOURNAL</span>
                     <h1>Article</h1>
                     <div className="breadcrumbs">
                         <Link to="/">Home</Link>
@@ -130,14 +130,14 @@ function ArticleDetail() {
             <footer className="site-footer">
                 <div className="footer-inner">
                     <div className="footer-brand">
-                        <img src="https://ruiinternet.co.ke/images/logo1.PNG" alt="RUII Logo" className="header-logo logo-bottom"  />
+                        <img src="https://ruiinternet.co.ke/images/logo1.PNG" alt="RUI Logo" className="header-logo logo-bottom"  />
                         <p>Ideas, technology and solutions for a connected future.</p>
                     </div>
 
                     <div className="footer-links">
                         <h4>Explore</h4>
                         <a href="https://ruiinternet.co.ke">Home</a>
-                        <a href="https://ruiinternet.co.ke/about">About RUII</a>
+                        <a href="https://ruiinternet.co.ke/about">About RUI</a>
                         <a href="https://ruiinternet.co.ke/services">Our Services</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/blog">Blog</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/career">Careers</a>
@@ -150,7 +150,7 @@ function ArticleDetail() {
                 </div>
 
                 <div className="footer-bottom">
-                    <p>© {new Date().getFullYear()} RUII. All rights reserved.</p>
+                    <p>© {new Date().getFullYear()} RUI. All rights reserved.</p>
                     <p>Built for ideas that make a difference.</p>
                 </div>
             </footer>
