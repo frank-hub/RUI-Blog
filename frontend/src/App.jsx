@@ -69,7 +69,7 @@ function App() {
 
                     <nav className="main-nav">
                         <a href="https://ruiinternet.co.ke">Home</a>
-                        <a href="https://ruiinternet.co.ke/about.html">About RUII</a>
+                        <a href="https://ruiinternet.co.ke/about.html">About RUI</a>
                         <a href="https://ruiinternet.co.ke/services.html">Our Services</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/blog" className="active">Blog</a>
                         <a href="https://ruiinternet.co.ke/frontend_cms/career">Careers</a>
